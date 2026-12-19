@@ -1,0 +1,56 @@
+{
+  "name": "dsh-movable-composer",
+  "version": "1.0.0",
+  "description": "A DeepSeek Harness plugin that lets you drag the composer anywhere in the window, with keyboard nudging, remembered position, and one-click docking.",
+  "license": "MIT",
+  "author": "liufeiyu",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "composer",
+    "ui",
+    "movable"
+  ],
+  "homepage": "https://github.com/liufeiyu/dsh-movable-composer#readme",
+  "bugs": {
+    "url": "https://github.com/liufeiyu/dsh-movable-composer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liufeiyu/dsh-movable-composer.git"
+  },
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "screenshots.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  }
+}

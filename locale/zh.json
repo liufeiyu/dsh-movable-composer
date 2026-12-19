@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "可移动输入框",
+    "description": "把输入框拖到窗口任意位置；支持自由悬浮、方向键微调、位置记忆与一键停靠。",
+    "detail": "docs/DETAIL.md"
+  }
+}

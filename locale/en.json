@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Movable composer",
+    "description": "Drag the composer anywhere in the window, with keyboard nudging, remembered position, and one-click docking.",
+    "detail": "docs/DETAIL.md"
+  }
+}
